@@ -1,0 +1,5 @@
+# Keep shell scripts with Unix line endings and batch files with Windows ones
+*.sh  text eol=lf
+*.bat text eol=crlf
+*.v   text eol=lf
+*.sv  text eol=lf
