@@ -1,0 +1,26 @@
+# Simulation outputs (regenerated on every run)
+sim
+sim.log
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.out
+
+# Vivado / Xilinx
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+
+# Editors and OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
